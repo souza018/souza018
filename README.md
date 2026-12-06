@@ -21,7 +21,7 @@
 
 ```yaml
 USER:
-  name: "SEU NOME"
+  name: "PEDRO SOUZA"
   role: "Software Developer"
   location: "Brazil 🇧🇷"
 
